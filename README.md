@@ -1,8 +1,8 @@
 # NORTH WIND · 北风
 
 [![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
-[![rank](https://make.fun/badge/laidian9798/north-wind-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
-[![reward](https://make.fun/badge/laidian9798/north-wind-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/laidian9798/north-wind-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/laidian9798/north-wind-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
 
 Polar night curling on a frozen lake: deep-blue night ice, warm lanterns along
 the banks, a green aurora overhead, and the aurora spirit throwing yellow
